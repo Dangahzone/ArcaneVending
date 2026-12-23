@@ -1,0 +1,1 @@
+A one stop shop for all mage needs. Set up orders for portals, food/water, even liminal anchors. Mages can list their services and take orders as desired, with proper sorting on both ends. Set a tip amount, accept a trade or provide a kindness, your choice
